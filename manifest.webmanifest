@@ -1,0 +1,19 @@
+{
+  "name": "ゼーガペインETR ハル決戦失敗後判定",
+  "short_name": "ハル判定",
+  "description": "ゼーガペインETR ハル決戦失敗後判定ツール（端末内で計算、通信不要）",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fb",
+  "theme_color": "#10233f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
