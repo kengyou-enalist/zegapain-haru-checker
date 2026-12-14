@@ -1,7 +1,7 @@
 /* Service Worker: ビルド後のファイルを端末内に保存し、オフラインでも開けるようにする。
    通信先は同じフォルダのファイルだけで、外部サーバーへは接続しない。 */
 const CACHE_PREFIX = "zegapain-haru-checker-";
-const CACHE_NAME = CACHE_PREFIX + "v12";
+const CACHE_NAME = CACHE_PREFIX + "v13";
 const PRECACHE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (event) => {
