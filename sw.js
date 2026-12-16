@@ -2,7 +2,7 @@
    画面（index.html）は毎回新しいものを取りに行き、通信できない時だけ保存分を使う。
    通信先は同じフォルダのファイルだけで、外部サーバーへは接続しない。 */
 const CACHE_PREFIX = "zegapain-haru-checker-";
-const CACHE_NAME = CACHE_PREFIX + "v31";
+const CACHE_NAME = CACHE_PREFIX + "v32";
 const PRECACHE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 /** この版までの画面は自分で読み直せないため、ここから読み直させる */
 const LAST_OLD_VERSION = 29;
