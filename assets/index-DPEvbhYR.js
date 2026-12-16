@@ -6,8 +6,7 @@
     <h2>注意事項</h2>
     <ul>
       <li>実戦データから決めた条件で判定</li>
-      <li>入力漏れや入力ミスがあると正しく判定できない</li>
-      <li>質問の答えを間違えると、判定も間違うことがある</li>
+      <li>入力漏れや入力ミスがあると正しく判定できないので注意</li>
       <li>サンプル件数：${_e}件</li>
       <li>260G以内当選率：100%</li>
       <li>260G以内当選率は現在のもので今後低下する可能性あり</li>
@@ -54,7 +53,7 @@
     <section class="panel">
       <h2>当選履歴の入力</h2>
       <p class="lead">データカウンターの当選履歴を入力<br>入力するのは今回の連チャンの当選のみ<br>新しい順に1番目の欄から入力<br><strong>連チャンの開始はRBか${D+1}G以上の当選</strong></p>
-      <p class="lead fields-t"><strong>種別</strong><br>当選の種類<br>BB、RB、ARTから選択<br><strong>スタート</strong>：その当選までに回したゲーム数<br><strong>出玉</strong>：その当選で獲得した枚数<br><strong>当選時刻</strong>：必要時のみ入力欄を自動表示</p>
+      <p class="lead fields-t"><strong>種別</strong><br><strong>当選の種類</strong>：BB、RB、ARTから選択<br><strong>スタート</strong>：その当選までに回したゲーム数<br><strong>出玉</strong>：その当選で獲得した枚数<br><strong>当選時刻</strong>：必要時のみ入力欄を自動表示</p>
       <div class="e-head" aria-hidden="true"><span></span><span>種別</span><span>スタート</span><span>出玉</span><span></span></div>
       <div class="entries">${Ue(t)}</div>
       <div class="actions">
